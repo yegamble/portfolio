@@ -19,8 +19,8 @@
     "p1": "I started writing code at Central Washington University in 2013, where I served as Student Government President and earned the Boeing Scholarship. My path took me across the Pacific to New Zealand — first for a degree at the University of Auckland, then into the tech industry as a software engineer building systems that would reach millions of users.",
     "p2_before": "At ",
     "p2_link": "realestate.co.nz",
-    "p2_after": ", I became a key engineer on New Zealand’s most established real estate portal. I shipped industry-first features — instant price change alerts and transparent price history — that competitors copied months later. I designed a serverless notification system on AWS Lambda integrated with Braze that delivered listing alerts to every user on the platform, and led company-wide workshops on serverless architecture and observability.",
-    "p3": "I’m building Vidra — an open-source, PeerTube-compatible video streaming platform in Go — split across vidra-core (streaming, transcoding, P2P delivery) and vidra-user (identity and federation). It federates with PeerTube and Mastodon via ActivityPub and with Bluesky via ATProto, so creators reach audiences across networks without vendor lock-in. Bandwidth egress for a small-to-medium instance can run anywhere from hundreds to tens of thousands of dollars per month; I’ve engineered it to near-zero via Backblaze B2 and Cloudflare’s Bandwidth Alliance. I care about scalable systems, infrastructure automation, and the open web."
+    "p2_after": ", I became a key engineer on New Zealand’s longest-standing property portal (about 2.1M monthly users). I shipped industry-first features — instant price change alerts and transparent price history — that competitors copied months later. I designed a serverless notification system on AWS Lambda (Python and TypeScript) integrated with Braze that delivered listing alerts to every user on the platform, and led company-wide workshops on serverless architecture and observability.",
+    "p3": "I’m building Vidra — an open-source, PeerTube-compatible video streaming platform in Go — serving 300,000 monthly visitors. Go services handle streaming, transcoding, federation, and search, with a Next.js/TypeScript front end. It federates with PeerTube and Mastodon via ActivityPub and with Bluesky via ATProto, so creators reach audiences across networks without vendor lock-in. Bandwidth egress for a small-to-medium instance can run anywhere from hundreds to tens of thousands of dollars per month; I’ve engineered it to near-zero via Backblaze B2 and Cloudflare’s Bandwidth Alliance. I care about scalable systems, infrastructure automation, and the open web. With 6+ years in Go, TypeScript, Python, and AWS, I build daily with agentic AI coding tools (Claude Code) and own the correctness of everything I ship."
   },
   "experience": {
     "heading": "Experience",
@@ -32,16 +32,16 @@
       {
         "id": "independent",
         "dates": "2024 — Present",
-        "title": "Full Stack Engineer",
-        "company": "Independent",
-        "description": "Architecting Vidra — an open-source, PeerTube-compatible video streaming platform in Go — as a two-service production system: vidra-core handles streaming, transcoding, and P2P delivery; vidra-user handles identity, federation, and the social graph. Federates with PeerTube and Mastodon via ActivityPub and with Bluesky via ATProto for cross-platform reach without vendor lock-in. Bandwidth egress on a small-to-medium instance typically runs from hundreds to tens of thousands of dollars per month; engineered to near-zero by routing origin storage through Backblaze B2 and delivery through Cloudflare via the Bandwidth Alliance. Production stack: Docker, GitHub Actions CI/CD, PostgreSQL, Redis for caching and rate-limiting, designed for horizontal scale behind a load balancer."
+        "title": "Founder & Principal Software Engineer",
+        "company": "Vidra",
+        "description": "Building and running Vidra — an open-source, PeerTube-compatible video streaming platform in Go — serving 300,000 monthly visitors, with about 600,000 video views a month. Go services handle streaming, transcoding, P2P delivery, identity, federation, and search, with a Next.js/TypeScript front end. Federates with PeerTube and Mastodon via ActivityPub and with Bluesky via ATProto for cross-platform reach without vendor lock-in. Bandwidth egress on a small-to-medium instance typically runs from hundreds to tens of thousands of dollars per month; engineered to near-zero by routing origin storage through Backblaze B2 and delivery through Cloudflare via the Bandwidth Alliance. Production stack: Docker, GitHub Actions CI/CD, PostgreSQL, Redis for caching and rate-limiting, designed for horizontal scale behind a load balancer. 74 tagged releases shipped through GitHub Actions and Docker."
       },
       {
         "id": "realestate",
         "dates": "2021 — 2024",
         "title": "Full Stack Engineer",
         "company": "realestate.co.nz",
-        "description": "Shipped industry-first features for New Zealand’s most established real estate portal — instant price change alerts and transparent price history that competitors copied months later. Designed and built a serverless notification system on AWS Lambda integrated with Braze, delivering daily and weekly listing alerts platform-wide. Led company-wide workshops on Serverless architecture and New Relic observability. Contributed to the EmberJS frontend rebuild that received positive feedback from agents and users nationally."
+        "description": "Shipped industry-first features for New Zealand’s longest-standing property portal (about 2.1M monthly users) — instant price change alerts and transparent price history that competitors copied months later. Designed and built a serverless notification system on AWS Lambda (Python and TypeScript) integrated with Braze, delivering daily and weekly listing alerts platform-wide. Led company-wide workshops on Serverless architecture and New Relic observability. Contributed to the EmberJS frontend rebuild that received positive feedback from agents and users nationally. Worked on the agent-facing portal that lets real estate agents post their own listings."
       },
       {
         "id": "prostock",
