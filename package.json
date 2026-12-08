@@ -21,7 +21,7 @@
     "preview": "pnpm run build:worker && opennextjs-cloudflare preview"
   },
   "dependencies": {
-    "i18next": "^27.2.2",
+    "i18next": "^27.2.10",
     "next": "16.4.6",
     "openpgp": "^6.3.3",
     "react": "^19.3.1",
